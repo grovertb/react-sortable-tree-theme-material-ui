@@ -1,51 +1,25 @@
-# Change Log
+# Changelog
 
-All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
+## 2.0.0
 
-<a name="2.0.0"></a>
-# [2.0.0](https://github.com/frontend-collective/react-sortable-tree-theme-file-explorer/compare/v1.1.3...v2.0.0) (2018-09-04)
+### Breaking changes
 
+- Requires React 19.2, MUI 7 or 9 and `@nosferatu500/react-sortable-tree` 7, the maintained fork. Version 1 stays available for React 16 and the original package.
+- Published as an ES module only.
 
-### Styles
+### Added
 
-* run prettier ([a6aa65e](https://github.com/frontend-collective/react-sortable-tree-theme-file-explorer/commit/a6aa65e))
+- Expand and collapse button on nodes with children.
+- Colors, corners and fonts from the MUI theme, including dark mode.
+- Subtitles, search highlights, drop previews, connector lines and a progress indicator for lazy children.
+- Keyboard drag and drop, and right-to-left layouts.
+- `createMaterialTheme`, to change the indentation and translate the labels.
+- TypeScript types.
 
+### Removed
 
-### BREAKING CHANGES
+- `@material-ui/styles`, `react-virtualized`, `react-dnd-scrollzone`, `lodash.isequal`, `prop-types` and `@hot-loader/react-dom`. The package has no runtime dependencies.
 
-* now uses react-sortable-tree@2
+## 1.x
 
-
-
-<a name="1.1.3"></a>
-## [1.1.3](https://github.com/frontend-collective/react-sortable-tree-theme-file-explorer/compare/v1.1.2...v1.1.3) (2018-09-04)
-
-
-
-<a name="1.1.2"></a>
-## [1.1.2](https://github.com/frontend-collective/react-sortable-tree-theme-file-explorer/compare/v1.1.1...v1.1.2) (2017-11-28)
-
-
-### Bug Fixes
-
-* silence warning on latest react-sortable-tree ([7c81d55](https://github.com/frontend-collective/react-sortable-tree-theme-file-explorer/commit/7c81d55))
-
-
-
-<a name="1.1.1"></a>
-## [1.1.1](https://github.com/frontend-collective/react-sortable-tree-theme-file-explorer/compare/v1.1.0...v1.1.1) (2017-11-01)
-
-
-### Bug Fixes
-
-* make canDrag work. Fixes [#5](https://github.com/frontend-collective/react-sortable-tree-theme-file-explorer/issues/5) ([f82d6c1](https://github.com/frontend-collective/react-sortable-tree-theme-file-explorer/commit/f82d6c1))
-
-
-
-<a name="1.1.0"></a>
-# 1.1.0 (2017-10-29)
-
-
-### Features
-
-* Complete basic appearance ([98a8d09](https://github.com/frontend-collective/react-sortable-tree/commit/98a8d09))
+Version 1 had no changelog of its own. See the [published versions](https://www.npmjs.com/package/react-sortable-tree-theme-material-ui?activeTab=versions).

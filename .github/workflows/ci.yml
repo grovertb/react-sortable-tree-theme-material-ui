@@ -1,0 +1,30 @@
+name: CI
+
+on:
+  push:
+    branches: [next]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        mui: [7, 9]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - if: matrix.mui == 7
+        run: npm install --no-save @mui/material@7
+      - if: matrix.mui == 9
+        run: npm run lint && npm run typecheck
+      - run: npm test
+      - if: matrix.mui == 9
+        run: npm run build && npm run check:package && npm run build:demo
