@@ -17,3 +17,5 @@ cc-test-reporter
 # Build directories (Will be preserved by npm)
 dist
 build
+demo-dist
+*.tgz
